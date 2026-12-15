@@ -21,11 +21,7 @@
 
 {1 :dmtrKovalenko/fff.nvim
  :build (λ []
-          ((. (require :fff.download) :build_binary) (λ [ok err]
-                                                       (vim.schedule (λ []
-                                                                       (vim.notify (if ok
-                                                                                       "fff.nvim built!"
-                                                                                       err)))))))
+          ((. (require :fff.download) :download_or_build_binary)))
  : opts
  :lazy false
  : init
